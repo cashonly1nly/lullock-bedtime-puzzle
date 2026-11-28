@@ -1,1 +1,0 @@
-Temporary file created only to reveal the repository About section on an empty repository. It will be deleted after the About section is set.
